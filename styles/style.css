@@ -1,1 +1,4 @@
 /* Shared styles */
+/* clubs page styles */
+.clubs { padding: 20px; }
+@media (max-width: 600px) { .clubs { padding: 10px; } }
