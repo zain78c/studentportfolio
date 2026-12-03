@@ -1,1 +1,4 @@
 /* Shared styles */
+/* join page styles */
+.join { padding: 20px; }
+@media (max-width: 600px) { .join { padding: 10px; } }
