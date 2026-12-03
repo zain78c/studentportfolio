@@ -1,1 +1,4 @@
 /* Shared styles */
+/* index page styles */
+.index { padding: 20px; }
+@media (max-width: 600px) { .index { padding: 10px; } }
