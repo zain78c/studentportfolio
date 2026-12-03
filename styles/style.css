@@ -1,1 +1,4 @@
 /* Shared styles */
+/* highlights page styles */
+.highlights { padding: 20px; }
+@media (max-width: 600px) { .highlights { padding: 10px; } }
